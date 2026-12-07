@@ -1,36 +1,36 @@
 # cosmic-loongarch upstream lockfile
 # 用途：锁定上游 cosmic-epoch 及其子模块的精确 commit，保证任何人构建出同一份代码
 # 生成：scripts/10-fetch.sh --lock（本文件由脚本维护，可手工检查但不要手改）
-# epoch：epoch-1.11.0（2026-10-20）
+# epoch：epoch-1.12.0（2026-12-01）
 # 格式：<name> <commit> <官方 URL>（name = 子模块目录名，与 patches/<name>/ 对应）
-cosmic-epoch e98f8289a22f9e612feee7d4c6ba197782db154b https://github.com/pop-os/cosmic-epoch
-cosmic-app-library 3651caff79bcf36f7c16ba5ed4f41de530c7b1a7 https://github.com/pop-os/cosmic-app-library
-cosmic-applets 328d142faac17c9cc3e00d434d05060411c007ea https://github.com/pop-os/cosmic-applets
-cosmic-bg 9520e16758693bc2f6845d52680f236d548edda2 https://github.com/pop-os/cosmic-bg
-cosmic-comp 8cb1802caada438bb5cc7670dfabdaca5fad0502 https://github.com/pop-os/cosmic-comp
-cosmic-edit 4ac1cc84f784d4f89327f3d3459af2633ceb4f12 https://github.com/pop-os/cosmic-edit
-cosmic-files 3cc4b8003e8d08349c7ced8a9cdd10cdfa45d38c https://github.com/pop-os/cosmic-files
-cosmic-greeter 80e8a104b75a01ab8df52bca7b8bde6dbcdb8133 https://github.com/pop-os/cosmic-greeter
+cosmic-epoch 8653f82a0094894ef69c685923e5f78371b70f8c https://github.com/pop-os/cosmic-epoch
+cosmic-app-library d95cb7a285e699f69857ef0b7fa8921610cd96f9 https://github.com/pop-os/cosmic-app-library
+cosmic-applets c0fca14c85d3f0f2c32065dbc5b3c6382afe89d8 https://github.com/pop-os/cosmic-applets
+cosmic-bg 54c39c4f387b1bdc3aecd75071342026b7d8aef3 https://github.com/pop-os/cosmic-bg
+cosmic-comp 0681eaf68324d2afd8cac175d1e10a22b7d34cdf https://github.com/pop-os/cosmic-comp
+cosmic-edit a741508e8465b2aea6a5496b93b329f148487aed https://github.com/pop-os/cosmic-edit
+cosmic-files f120c0cc6f994b577e88943f7cd98dd561561400 https://github.com/pop-os/cosmic-files
+cosmic-greeter d01786a53f82e1f1ad1fa9ca1634f0a4906fd84c https://github.com/pop-os/cosmic-greeter
 cosmic-icons f1a282a0822aed1f0083dd2ab2e6c65bd5b401eb https://github.com/pop-os/cosmic-icons
-cosmic-idle 6d6f07af60bb307882cdcbd0bda0a6fc76bd0df3 https://github.com/pop-os/cosmic-idle
-cosmic-initial-setup 653a4db1841e70ef8e36d3c6f0a14b7fce335697 https://github.com/pop-os/cosmic-initial-setup
-cosmic-launcher b6c2ed7d1224a94568b083162ea6b79409ef111b https://github.com/pop-os/cosmic-launcher
-cosmic-monitor d79ff440dfa899ea6e9a3019dcfd9f9e8a44448d https://github.com/pop-os/cosmic-monitor
-cosmic-notifications 382927dc48964f3b098429ad6b836cc4b7e7ecf2 https://github.com/pop-os/cosmic-notifications
-cosmic-osd 4f96e98981712f02b98f704a6f19c4c6a58b378b https://github.com/pop-os/cosmic-osd
-cosmic-osk 6b146a2b0a23d88ae84223ad06c6813bda5a9386 https://github.com/pop-os/cosmic-osk
-cosmic-panel ca20ce3185b3b4404f429d59d429c40b58a2ddef https://github.com/pop-os/cosmic-panel
-cosmic-player 34a41f247a37eb681dd5c27c832e2d1f3c1dc1e4 https://github.com/pop-os/cosmic-player
-cosmic-randr f1a97655c97e8799bf4a37a8f5103a8ab5e5068d https://github.com/pop-os/cosmic-randr
-cosmic-screenshot 45549f7e940d495ecee9268f58824668814e970c https://github.com/pop-os/cosmic-screenshot
-cosmic-session 4b0a0a24e98b9e755b6a7146e4cb29539cacda0a https://github.com/pop-os/cosmic-session
-cosmic-settings f1d00fc06e18203e880771617657067c10c43321 https://github.com/pop-os/cosmic-settings
-cosmic-settings-daemon 655b14fb9572dd7f7231ec6c343c63984e99741a https://github.com/pop-os/cosmic-settings-daemon
+cosmic-idle 63a1605b0d7027e88e82402623ee0373106bf806 https://github.com/pop-os/cosmic-idle
+cosmic-initial-setup edf9290b601d0ebcf432cb858479309246221a1f https://github.com/pop-os/cosmic-initial-setup
+cosmic-launcher dc4be6132f74bab898e855372243576a270ac80d https://github.com/pop-os/cosmic-launcher
+cosmic-monitor 41302aae87edd69ae07de173cfa62d9e95278c86 https://github.com/pop-os/cosmic-monitor
+cosmic-notifications ec04a74d4f68be668d4b4b1e8f6a78ea413e167c https://github.com/pop-os/cosmic-notifications
+cosmic-osd 3d8f746c02a3720a713bad0ec2fa21d280f2ed81 https://github.com/pop-os/cosmic-osd
+cosmic-osk 588a52bd73c99c60714d3645ede583decbe78a20 https://github.com/pop-os/cosmic-osk
+cosmic-panel 7e3dc12e50d80181b8f935a33e5896e3a76ec096 https://github.com/pop-os/cosmic-panel
+cosmic-player eb64fd13052930a41856369e9a0887045ae33948 https://github.com/pop-os/cosmic-player
+cosmic-randr 51d8089a5d3c32470a54621ede580e499cd1e93e https://github.com/pop-os/cosmic-randr
+cosmic-screenshot 0c7eb5779d451fe1158593fdd165345ed5f411b6 https://github.com/pop-os/cosmic-screenshot
+cosmic-session 3eaaa04844de1f5d8b1327471fd6fa8dd6cc3444 https://github.com/pop-os/cosmic-session
+cosmic-settings 33991c179a75e736b43488c6fc67af7604b5a3fa https://github.com/pop-os/cosmic-settings
+cosmic-settings-daemon 03ea96f3fa0e118491b9186a9a2df94cb6cadbee https://github.com/pop-os/cosmic-settings-daemon
 cosmic-sound-theme bf5335fe1af0cb3bee83e1ad2371410ee434658d https://github.com/pop-os/cosmic-sound-theme
-cosmic-store 16b1667e43c634318a99995c8eb77c23603ae560 https://github.com/pop-os/cosmic-store
-cosmic-term 699ac42384b917029082d45a01a9261a4ba75c45 https://github.com/pop-os/cosmic-term
-cosmic-viewer 300210f1c7d86ba14a43602e40dd5fe1deb16703 https://github.com/pop-os/cosmic-viewer
+cosmic-store 9a89876261fda1db95f9cf03b6d8f852efa8d0be https://github.com/pop-os/cosmic-store
+cosmic-term 92b3fb5451e28d27059c2adc5379b6aee420b8c9 https://github.com/pop-os/cosmic-term
+cosmic-viewer 067c4fd0dba16a57a029aff40a0410af45bbe580 https://github.com/pop-os/cosmic-viewer
 cosmic-wallpapers da595bba495cb8fc57f26505621fc25000218349 https://github.com/pop-os/cosmic-wallpapers
-cosmic-workspaces-epoch cb953ea0e6fb45ac8f62f9c52f1347c971388e03 https://github.com/pop-os/cosmic-workspaces-epoch
-pop-launcher 86c2639ba82f4d846c801abe84fcea8ae8e7d716 https://github.com/pop-os/pop-launcher
-xdg-desktop-portal-cosmic f448ddfb296bf7bb23517b24b2f532559a334a1c https://github.com/pop-os/xdg-desktop-portal-cosmic
+cosmic-workspaces-epoch f244ea6da0ce17076579d69a6379071c677f3fa7 https://github.com/pop-os/cosmic-workspaces-epoch
+pop-launcher 4111617b7345134abe67332a7baa5ef12538f412 https://github.com/pop-os/pop-launcher
+xdg-desktop-portal-cosmic e046d1f29669e24d76fa7042e88e91dca8cdb782 https://github.com/pop-os/xdg-desktop-portal-cosmic
