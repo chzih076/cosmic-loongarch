@@ -129,6 +129,14 @@ if [ "${#DATA[@]}" -gt 0 ] && command -v dpkg >/dev/null; then
             *) case "$rel" in
                    usr/share/wayland-sessions/*) add_file cosmic-session "$rel" || true ;;
                    usr/share/xdg-desktop-portal/*) add_file xdg-desktop-portal-cosmic "$rel" || true ;;
+                   # K-015: sysext 构建产物中有些默认配置在旧系统里没有归属包
+                   # （如 Shortcuts/v1/defaults），必须显式归到对应组件，否则快捷键失效
+                   usr/share/cosmic/com.system76.CosmicSettings.Shortcuts/*) add_file cosmic-settings "$rel" || true ;;
+                   usr/share/cosmic/com.system76.CosmicComp/*) add_file cosmic-comp "$rel" || true ;;
+                   usr/share/cosmic/com.system76.CosmicTheme.*) add_file cosmic-settings "$rel" || true ;;
+                   usr/share/cosmic/com.system76.CosmicTk/*) add_file cosmic-settings "$rel" || true ;;
+                   usr/share/cosmic/com.system76.CosmicPanel*) add_file cosmic-panel "$rel" || true ;;
+                   usr/share/cosmic/com.system76.CosmicAppList/*) add_file cosmic-applets "$rel" || true ;;
                esac ;;
         esac
     done
