@@ -2,6 +2,16 @@
 
 本仓库只分发**补丁与脚本**，版本以「Iteration」划分；每个补丁的动机、分级、证据见 `patches/` 与 `docs/KNOWN-ISSUES.md`。
 
+## Iteration 5 — 2026-12-10
+
+### 修复快捷键失效（K-015）
+
+- 现象：所有 `Super` 快捷键无反应，`cosmic-comp` 报 `shortcuts ... NotFound`
+- 根因：`40-package.sh` 按 `dpkg -S` 归属数据文件，而
+  `/usr/share/cosmic/.../Shortcuts/v1/defaults` 在旧系统中无归属包 → 未打包
+- 修复：cosmic-settings 包补上 `defaults`（116 键位）；脚本增加 `/usr/share/cosmic/**` 显式归属
+- 注意：系统级默认配置只在 `cosmic-comp` 启动时读取，补装后需注销/重启
+
 ## Iteration 4 — 2026-12-08
 
 ### 跟进上游 epoch-1.12.0

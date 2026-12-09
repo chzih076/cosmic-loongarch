@@ -115,3 +115,27 @@ curl -s "https://api.github.com/repos/pop-os/cosmic-comp/commits?per_page=5"
 | 包数量 | 37 个 `1.10.x`（含 `cosmic-comp 1.10.0+cosmic-loongarch1`） |
 | 二进制覆盖 | 47/47，46 个逐字节一致 + 1 个（cosmic-comp）为补丁版 |
 | 包管理器 | `dpkg`/`oma` 正常，`/usr` 可写 |
+
+---
+
+## 9. 踩坑记录：数据文件白名单（K-015）
+
+**现象**：升级后所有 `Super` 快捷键失效，`cosmic-comp` 日志报：
+
+```
+shortcuts defaults config error: NotFound
+shortcuts custom config error: NotFound
+```
+
+**根因**：打包脚本按 `dpkg -S` 判断「每个数据文件原本属于哪个包」，但构建产物里
+`/usr/share/cosmic/com.system76.CosmicSettings.Shortcuts/v1/defaults` 在旧系统
+（AOSC 的 COSMIC 1.0.x）中**没有任何包拥有** → 被当作无关文件跳过 → 没有打进
+`cosmic-settings` 包 → `cosmic-comp` 读不到默认键位 → 全部快捷键失效。
+
+**修复**：
+1. `cosmic-settings` 包补上该 `defaults` 文件（116 个键位，约 6.9 KB）
+2. `40-package.sh` 增加 `/usr/share/cosmic/**` 的显式归属规则（不依赖 `dpkg -S`）
+
+**另一个坑**：`cosmic-comp` 只监听**用户级**配置目录（`~/.config/cosmic/`）的
+变化，**系统级默认配置（`/usr/share/cosmic/`）只在启动时读取一次** → 补装
+`defaults` 后必须**注销重登或重启**才生效（不能靠配置热重载 ✗）。
